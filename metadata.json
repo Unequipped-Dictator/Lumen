@@ -1,0 +1,6 @@
+{
+  "name": "Lumen",
+  "description": "Atmospheric dark-mode music player with fluid liquid-art cards, frosted glass dock, live LED spectrum visualizer, and built-in ambient synth playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
